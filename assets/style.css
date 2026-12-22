@@ -358,3 +358,5 @@ table.spec code{font-family:ui-monospace,monospace;background:#f1f0f8;color:#4a3
 .theme-nabd-fitness.phone .x-chips span,.theme-mahfaza-fintech.phone .x-chips span,.theme-wasl-logistics.phone .x-chips span{background:#1c2a20;color:#eafff1}
 .theme-mahfaza-fintech.phone .x-chips span{background:#0c2742}
 .theme-wasl-logistics.phone .x-chips span{background:#16233c}
+.theme-nabd-fitness.phone .x-stats b,.theme-mahfaza-fintech.phone .x-stats b,.theme-wasl-logistics.phone .x-stats b{color:#fff}
+.theme-nabd-fitness.phone .x-stats small,.theme-mahfaza-fintech.phone .x-stats small,.theme-wasl-logistics.phone .x-stats small{color:#cfd8dc}
