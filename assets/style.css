@@ -204,3 +204,16 @@ footer{border-top:1px solid var(--line);background:#fff;padding:44px 0}
 .card-media{padding:34px 0 36px}
 .card-media .phone{border-radius:36px;border-bottom:7px solid #17142b;min-height:0}
 .detail-phones .phone{box-shadow:0 30px 60px rgba(0,0,0,.30)}
+.phone{display:flex;flex-direction:column;width:232px;padding-bottom:0}
+.ui-nav{position:relative;inset:auto;margin:auto -16px 0;padding:12px 8px}
+.x-row>div{flex:1;min-width:0}
+.x-row b,.x-row small{overflow-wrap:break-word}
+.x-search{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.x-board{grid-template-columns:repeat(3,minmax(0,1fr))}
+.x-col{min-width:0}.x-kcard b,.x-kcard small{overflow-wrap:anywhere}
+.x-slots span{white-space:nowrap;font-size:.8rem;padding-inline:2px}
+.x-actions span{white-space:nowrap}
+.x-card-bank strong{white-space:nowrap;font-size:1.45rem}
+.x-tile small{white-space:nowrap}
+.x-ring-center{background:rgba(255,255,255,.88);border-radius:50%;width:92px;height:92px;margin:auto;inset:0}
+.x-video{height:230px}
