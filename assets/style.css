@@ -293,3 +293,11 @@ table.spec code{font-family:ui-monospace,monospace;background:#f1f0f8;color:#4a3
 .featured-phones .phone{width:226px}
 .detail-phones .phone.big{width:244px}
 .shots .phone{width:246px}
+.shot .phone{height:auto}
+.featured-phones .phone{width:248px}
+.x-row em{white-space:nowrap}
+.x-chips{flex-wrap:nowrap}
+.x-chips span{white-space:nowrap;padding:4px 10px;font-size:.78rem}
+.x-search{color:#4a4560;font-size:.85rem;font-weight:600}
+.x-row small{font-size:.72rem}
+.x-trow>div{flex:1;min-width:0}
