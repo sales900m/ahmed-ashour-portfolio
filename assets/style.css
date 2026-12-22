@@ -301,3 +301,5 @@ table.spec code{font-family:ui-monospace,monospace;background:#f1f0f8;color:#4a3
 .x-search{color:#4a4560;font-size:.85rem;font-weight:600}
 .x-row small{font-size:.72rem}
 .x-trow>div{flex:1;min-width:0}
+.x-row{padding-inline:2px}
+.x-stats small{white-space:nowrap}
