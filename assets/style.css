@@ -360,3 +360,46 @@ table.spec code{font-family:ui-monospace,monospace;background:#f1f0f8;color:#4a3
 .theme-wasl-logistics.phone .x-chips span{background:#16233c}
 .theme-nabd-fitness.phone .x-stats b,.theme-mahfaza-fintech.phone .x-stats b,.theme-wasl-logistics.phone .x-stats b{color:#fff}
 .theme-nabd-fitness.phone .x-stats small,.theme-mahfaza-fintech.phone .x-stats small,.theme-wasl-logistics.phone .x-stats small{color:#cfd8dc}
+/* ===== card screenshot over hero ===== */
+.card-media{height:360px}
+.card-phone{position:absolute;z-index:2;inset-inline-end:18px;bottom:-46px;width:196px;transform:rotate(-4deg);box-shadow:0 30px 54px rgba(0,0,0,.45);pointer-events:none}
+.card-phone .ui-head{padding:8px 10px}.card-phone .ui-logo{width:28px;height:28px}
+.card-logo{bottom:64px}.card-appname{bottom:14px;max-width:55%}
+/* ===== splash layout variants ===== */
+.splash-v2 .splash-body{margin:auto 16px 22px;background:rgba(255,255,255,.94);color:#17142b;border-radius:28px;padding:22px 18px 20px;box-shadow:0 24px 48px rgba(0,0,0,.35)}
+.splash-v2 .splash-body h4,.splash-v2 .splash-body p{text-shadow:none}
+.splash-v2 .splash-logo{width:72px;height:72px;margin-top:-58px}
+.splash-v3{align-items:flex-end}
+.splash-v3 .splash-body{text-align:right;margin:0;padding:30px 24px 34px;background:linear-gradient(0deg,rgba(8,4,20,.92),transparent)}
+.splash-v3 .splash-logo{width:64px;height:64px;border-radius:50%}
+.splash-v3 .splash-body h4{font-size:2.5rem}
+.splash-v4 .splash-body{margin:auto;padding:26px 20px;text-align:center}
+.splash-v4 .splash-shade{background:radial-gradient(circle at 50% 42%,transparent 26%,rgba(4,6,16,.88) 78%)}
+.splash-v4 .splash-logo{width:118px;height:118px;border-radius:34px}
+.splash-v4 .x-cta{border-radius:999px}
+/* ===== inner identity per app ===== */
+.theme-dawwar-food.phone{background:#fff7ef}.theme-dawwar-food.phone .ui-head{background:linear-gradient(120deg,#ff6b35,#ffb703);color:#fff;border-radius:0 0 22px 22px;margin:-14px -12px 12px;padding:16px 14px}
+.theme-dawwar-food.phone .ui-nav{border-radius:999px;margin:10px;background:#2b1608}
+.theme-shifa-clinic.phone{background:#f2fbfb}.theme-shifa-clinic.phone .x-row,.theme-shifa-clinic.phone .x-trow{background:#fff;border:1px solid #d7f0ee;border-radius:18px;padding:10px}
+.theme-shifa-clinic.phone .x-cta{border-radius:999px}
+.theme-anaqa-store.phone{background:#fbf6ff}.theme-anaqa-store.phone .ui-head{border-bottom:2px solid #d4af37;padding-bottom:12px}
+.theme-anaqa-store.phone .x-row,.theme-anaqa-store.phone .x-trow{border-bottom:1px solid #ead9f5}
+.theme-anaqa-store.phone .x-cta{border-radius:4px;letter-spacing:.04em}
+.theme-nabd-fitness.phone .ui-head{border-bottom:2px solid #06d6a0;padding-bottom:12px}
+.theme-nabd-fitness.phone .ui-nav{border-radius:18px;margin:10px;background:#111a13;border:1px solid #06d6a0}
+.theme-madrasa-learn.phone{background:#f4f8ff}.theme-madrasa-learn.phone .ui-head{background:#4361ee;color:#fff;border-radius:20px;padding:12px}
+.theme-madrasa-learn.phone .x-row,.theme-madrasa-learn.phone .x-trow{background:#fff;border-radius:16px;border:2px solid #dbe7ff;padding:10px}
+.theme-dar-realestate.phone .ui-head{border-bottom:1px solid #d8c3a5;padding-bottom:12px}
+.theme-dar-realestate.phone .x-cta{border-radius:6px}
+.theme-mahfaza-fintech.phone .ui-head{background:linear-gradient(120deg,#0c2742,#0f4c5c);border-radius:18px;padding:12px}
+.theme-mahfaza-fintech.phone .ui-nav{border-radius:999px;margin:10px;background:#0c2742}
+.theme-rihla-travel.phone{background:#fff6f9}.theme-rihla-travel.phone .ui-head{background:linear-gradient(120deg,#f72585,#7209b7);color:#fff;border-radius:0 0 26px 26px;margin:-14px -12px 12px;padding:16px 14px}
+.theme-rihla-travel.phone .x-cta{border-radius:999px}
+.theme-siyana-home.phone{background:#f6f9fb}.theme-siyana-home.phone .x-row,.theme-siyana-home.phone .x-trow{background:#fff;border-inline-start:5px solid #fb8500;border-radius:10px;padding:10px}
+.theme-siyana-home.phone .x-cta{border-radius:10px}
+.theme-wasl-logistics.phone .ui-head{border-bottom:2px dashed #fca311;padding-bottom:12px}
+.theme-wasl-logistics.phone .x-row,.theme-wasl-logistics.phone .x-trow{background:#111d33;border-radius:8px;padding:10px}
+.theme-mataami-pos.phone{background:#fff5f5}.theme-mataami-pos.phone .ui-head{background:#1a0505;color:#fff;border-radius:14px;padding:12px}
+.theme-mataami-pos.phone .x-cta{border-radius:8px;text-transform:none}
+.theme-majlis-events.phone{background:#faf5ff}.theme-majlis-events.phone .ui-head{background:linear-gradient(120deg,#560bad,#b5179e);color:#fff;border-radius:22px;padding:12px}
+.theme-majlis-events.phone .ui-nav{border-radius:999px;margin:10px;background:#2b0650}
