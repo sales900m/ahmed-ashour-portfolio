@@ -403,3 +403,7 @@ table.spec code{font-family:ui-monospace,monospace;background:#f1f0f8;color:#4a3
 .theme-mataami-pos.phone .x-cta{border-radius:8px;text-transform:none}
 .theme-majlis-events.phone{background:#faf5ff}.theme-majlis-events.phone .ui-head{background:linear-gradient(120deg,#560bad,#b5179e);color:#fff;border-radius:22px;padding:12px}
 .theme-majlis-events.phone .ui-nav{border-radius:999px;margin:10px;background:#2b0650}
+.img-phone{padding:0;overflow:hidden;aspect-ratio:9/18.6;background:#111}
+.ui-shot{width:100%;height:100%;object-fit:cover;display:block}
+.card-phone{width:172px;transform:rotate(-4deg);bottom:-52px;inset-inline-end:16px}
+.shot .img-phone{min-height:0}
