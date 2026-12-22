@@ -104,3 +104,16 @@ footer{border-top:1px solid var(--line);background:#fff;padding:44px 0}
 .reveal{opacity:0;transform:translateY(24px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
 @media(max-width:980px){.hero-grid,.detail-grid,.two{grid-template-columns:1fr}.grid,.voices{grid-template-columns:1fr 1fr}.services,.steps,.tech-grid{grid-template-columns:1fr 1fr}.nav nav{display:none}.detail-phones{margin-top:20px}}
 @media(max-width:620px){.grid,.voices,.services,.steps,.feats,.stats-grid{grid-template-columns:1fr}.stats-grid{grid-template-columns:1fr 1fr}.phone.offset{display:none}.hero{padding-top:44px}.section{padding:54px 0}}
+.ui-map{position:relative;height:168px;margin:16px 0 12px;border-radius:20px;overflow:hidden;background:linear-gradient(140deg,#eef6ff,#e8fbf3);background-image:linear-gradient(rgba(23,20,43,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(23,20,43,.07) 1px,transparent 1px);background-size:26px 26px}
+.ui-map svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{position:absolute;width:18px;height:18px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--c1);border:3px solid #fff;box-shadow:0 6px 14px rgba(0,0,0,.25);z-index:2}
+.pin.a{bottom:16px;inset-inline-start:16px}.pin.b{top:14px;inset-inline-end:16px;background:var(--c2)}
+.ui-eta{position:absolute;bottom:12px;inset-inline-end:12px;background:#fff;border-radius:14px;padding:7px 14px;box-shadow:0 10px 24px rgba(23,20,43,.16);z-index:2}
+.ui-eta b{display:block;line-height:1.2;color:var(--c1)}.ui-eta small{color:var(--muted)}
+.ui-progress{height:9px;border-radius:999px;background:#eee;overflow:hidden;margin-top:14px}
+.ui-progress i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--c1),var(--c2))}
+.ui-wallet{margin:16px 0 12px;padding:20px;border-radius:22px;color:#fff;background:linear-gradient(140deg,#17142b,var(--c1))}
+.ui-wallet small{opacity:.85}.ui-wallet strong{display:block;font-family:Cairo;font-size:2.5rem;line-height:1.15}
+.ui-wallet-row{display:flex;gap:10px;margin-top:16px}
+.ui-wallet-row div{flex:1;background:rgba(255,255,255,.14);border-radius:14px;padding:9px;text-align:center}
+.ui-wallet-row b{display:block;line-height:1.25}
